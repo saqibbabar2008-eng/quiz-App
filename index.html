@@ -1,0 +1,63 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SBK Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+ integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+  crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+</head>
+<body>
+
+    
+    <div class="main">
+        
+        <div class="time">
+            <h1 id="timer" style="height: 100vh;"> SBK  12:00    </h1>
+        </div>
+        
+        
+        
+        
+        
+        <div class="heading">
+            <h1>Buld <span style="color: black;"> Quiz </span> App</h1>
+            <p class="para" style="font-weight: 600;" style="font-size: large;">
+     <span style="color: aliceblue;">   With  </span> Javascript
+            </p>
+        </div>
+        
+        
+        
+            <h2 id="ques"></h2>
+        
+        <div class="my-css">
+
+        <input onclick="checkQues()" type="radio" name="ans" id="">
+        <label id="opt1" for=""></label>
+        <br>
+
+        <input onclick="checkQues()" type="radio" name="ans" id="">
+        <label for="" id="opt2"></label>
+        <br>
+
+        
+
+        <input onclick="checkQues()" type="radio" name="ans" id="">
+        <label for="" id="opt3"></label>
+        
+    </div>
+        
+        <br><br>
+
+        
+        <button class="btn2" disabled id="btn" onclick="nextQues()">Next</button>
+        
+    
+    </div>
+    <script src="app.js"></script>
+</body>
+</html> 

@@ -1,0 +1,288 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Times New Roman', Times, serif;
+    font-weight: 200;
+}
+
+.heading{
+    border-radius: 20px;
+    border-bottom: 4px solid rgb(44, 43, 43);
+    width:  40%;
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+
+
+.para{
+    margin-top: 10px ;
+    margin-bottom: 10px;
+    font-size: large;
+    text-shadow: 1px 1px 6px ;
+}
+
+
+input[type="radio"] {
+    margin-bottom: 20px;
+    cursor: pointer;
+    
+}
+
+label {
+    line-height: 2;
+    padding: 5px;
+    font-size: larger;
+    color: white;
+    text-shadow: 0.1px 0.2px 0.5px;
+    cursor: pointer;
+    /* background-color: aqua; */
+}  
+
+.my-css{
+    width: 60%;
+    height: 30%;
+    text-align: center;
+    padding: 25px;
+    /* margin: 10px; */
+    margin-top: 10px;
+    margin-bottom: 2px;
+}
+
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    background: linear-gradient(135deg,  gray, black);
+    /* min-height: 100vh; */
+}
+
+button{
+     background-color: white;
+    color: black;
+    border: 1px solid black;
+    width: 20%;
+    height: 50px;
+    padding: 10px 5px 2px;
+    margin: 70px auto;
+    border-radius: 10px;
+    text-align: center;
+
+}
+
+
+
+h1{
+    color:white;
+    text-shadow: 0 0 10px rgba(255,255,255,0.5);
+    text-shadow: 1px 4px 5;
+}
+
+
+
+
+label{
+    color: white; 
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+
+.option{
+    color: white;
+    background: rgba(255,255,255,0.1);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+
+
+#ques{
+    color: white;
+    font-size: xx-large;
+    border-bottom: 00.1px solid  rgb(44, 43, 43);
+    border-radius: 9px;
+}
+
+
+.time{
+    position: fixed;
+    top: 10px;
+    right: 20px;
+    padding: 5px 10px;
+
+}
+
+
+/* btn code  */
+
+
+
+.btn2{
+    background-color: #C0C0C0;
+    color: black;
+    border: 2px solid gainsboro;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+    text-align: center;
+    padding: 10px;
+    text-shadow: 1px 3px 9px;
+    font-weight: 590;
+}
+.btn2:hover{
+    background-color: transparent;
+    cursor: pointer;
+    color: white;
+    border: 1px solid white;
+    height: 52px;
+
+}
+
+
+
+
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 730px;
+    max-width: 90%;
+    min-height: auto;
+    height: 520px;
+    border: 1px solid #c1c1c1;
+    box-shadow: 0 0 21px rgba(255, 255, 255, 0.5);
+    background: rgba(290,300,295,0.18);
+    backdrop-filter: blur(12px);
+    border-radius: 30px;
+    padding: 20px 5px;
+}
+
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+    .main {
+        width: 95%;
+        min-height: auto;
+        border-radius: 20px;
+        padding: 15px;
+    }
+
+    .heading {
+        width: 100%;
+        font-size: 22px;
+    }
+
+    #ques {
+        font-size: 24px;
+    }
+
+    label {
+        font-size: 18px;
+    }
+
+    button,
+    .btn2 {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .time {
+        top: 5px;
+        right: 10px;
+        font-size: 14px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+
+    .heading {
+        font-size: 16px;
+    }
+
+    #ques {
+        font-size: 20px;
+    }
+
+    label {
+        font-size: 16px;
+    }
+
+    .para {
+        font-size: 16px;
+    }
+}
+
+
+
+
+
+
+
+@media (max-width: 768px){
+
+    .main{
+        width: 95%;
+        height: auto;
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    .heading{
+        width: 100%;
+    }
+
+    .heading h1{
+        font-size: 28px;
+    }
+
+    #ques{
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .my-css{
+        width: 100%;
+        text-align: left;
+    }
+
+    label{
+        font-size: 18px;
+    }
+
+    .btn2{
+        width: 80%;
+        margin: 30px auto;
+    }
+
+    .time h1{
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px){
+
+    .heading h1{
+        font-size: 22px;
+    }
+
+    #ques{
+        font-size: 18px;
+    }
+
+    label{
+        font-size: 16px;
+    }
+
+    .btn2{
+        width: 100%;
+    }
+}
